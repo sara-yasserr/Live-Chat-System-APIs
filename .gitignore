@@ -1,0 +1,61 @@
+# Build Folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.csproj.user
+
+# Visual Studio
+.vs/
+*.dbmdl
+*.jfm
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+~$*
+*.tmp
+*.temp
+
+# Compiled binaries
+*.dll
+*.exe
+*.pdb
+
+# Publish output
+publish/
+out/
+dist/
+
+# Configuration
+appsettings.Development.json
+secrets.json
+
+# Packages
+*.nupkg
+packages/
+*.snupkg
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# JetBrains Rider
+.idea/
+
+# Backup files
+*.bak
+
+# Environment
+.env
+
+
