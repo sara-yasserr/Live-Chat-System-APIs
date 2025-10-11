@@ -41,11 +41,11 @@ Follow these steps to run the backend locally.
 ```bash
 git clone https://github.com/sara-yasserr/Live-Chat-System-APIs.git
 cd Live-Chat-System-APIs
-2️⃣ Restore Dependencies
+### 2️⃣ Restore Dependencies
 bash
 Copy code
 dotnet restore
-3️⃣ Apply Migrations (if needed)
+### 3️⃣ Apply Migrations (if needed)
 Ensure you have a valid connection string in:
 
 bash
@@ -56,7 +56,7 @@ Then run:
 bash
 Copy code
 dotnet ef database update --project LiveChatSystem.Infrastructure/LiveChatSystem.Infrastructure.csproj --startup-project LiveChatSystem.API/LiveChatSystem.API.csproj
-4️⃣ Run the Application
+### 4️⃣ Run the Application
 bash
 Copy code
 dotnet run --project LiveChatSystem.API/LiveChatSystem.API.csproj
@@ -65,7 +65,7 @@ By default, the API will run at:
 arduino
 Copy code
 https://localhost:5220
-📘 Swagger API Documentation
+### 📘 Swagger API Documentation
 Swagger is enabled for easy testing and API exploration.
 
 Once the project is running, open your browser and go to:
@@ -80,7 +80,7 @@ Test requests directly from the browser
 
 View request/response schemas
 
-💬 SignalR Hub
+### 💬 SignalR Hub
 The main SignalR hub is located in:
 
 swift
@@ -97,7 +97,7 @@ Copy code
 const connection = new signalR.HubConnectionBuilder()
     .withUrl("https://localhost:5220/chathub")
     .build();
-🧩 Layers Overview
+### 🧩 Layers Overview
 Layer	Description
 API	Contains controllers, SignalR hubs, and configurations. Entry point of the application.
 Application	Handles business logic and defines service interfaces.
@@ -115,10 +115,10 @@ Swagger is available only in Development mode by default.
 
 Logs and configurations can be extended in Program.cs.
 
-📜 License
+### 📜 License
 This project is open-source and available under the MIT License.
 
-👩‍💻 Author
+###👩‍💻 Author
 Sara Yasser
 
 yaml
