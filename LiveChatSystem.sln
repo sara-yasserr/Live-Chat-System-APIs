@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178 d17.12
+VisualStudioVersion = 17.12.35707.178
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveChatSystem.API", "LiveChatSystem.API\LiveChatSystem.API.csproj", "{C740B801-FD1A-44F2-82A4-58BEAC6AAD94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveChatSystem.Domain", "LiveChatSystem.Domain\LiveChatSystem.Domain.csproj", "{ED4DC501-E4BF-4B0C-B055-B92E4DC64A1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveChatSystem.Application", "LiveChatSystem.Application\LiveChatSystem.Application.csproj", "{E2BB49EA-178F-4E12-A7C8-436AEF6507E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveChatSystem.Infrastructure", "LiveChatSystem.Infrastructure\LiveChatSystem.Infrastructure.csproj", "{97D9EC82-D086-4AF0-AACD-6930374C2C79}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{C740B801-FD1A-44F2-82A4-58BEAC6AAD94}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C740B801-FD1A-44F2-82A4-58BEAC6AAD94}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C740B801-FD1A-44F2-82A4-58BEAC6AAD94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED4DC501-E4BF-4B0C-B055-B92E4DC64A1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED4DC501-E4BF-4B0C-B055-B92E4DC64A1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED4DC501-E4BF-4B0C-B055-B92E4DC64A1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED4DC501-E4BF-4B0C-B055-B92E4DC64A1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2BB49EA-178F-4E12-A7C8-436AEF6507E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2BB49EA-178F-4E12-A7C8-436AEF6507E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2BB49EA-178F-4E12-A7C8-436AEF6507E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2BB49EA-178F-4E12-A7C8-436AEF6507E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97D9EC82-D086-4AF0-AACD-6930374C2C79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97D9EC82-D086-4AF0-AACD-6930374C2C79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97D9EC82-D086-4AF0-AACD-6930374C2C79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97D9EC82-D086-4AF0-AACD-6930374C2C79}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LiveChatSystem.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48d03265bc0aeae2e6005929412704c875ddf6db")]
 [assembly: System.Reflection.AssemblyProductAttribute("LiveChatSystem.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LiveChatSystem.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
